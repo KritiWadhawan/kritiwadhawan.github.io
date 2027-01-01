@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kriti’s Portfolio</title>
+<meta name="description" content="A portfolio mapped onto a planet you can turn and explore.">
+<meta name="theme-color" content="#000000">
+  <script type="module" crossorigin src="./assets/index-7_Bpmdc7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D6VXPolX.css">
+</head>
+<body>
+<div id="runway" aria-hidden="true"></div>
+<canvas id="world" tabindex="0" role="application" aria-label="A planet made of domains. Drag or use the arrow keys to turn it. Use the domain list to open a section."></canvas>
+
+<h1 class="sr">Kriti’s Portfolio</h1>
+<button class="sr" id="skip" type="button">Skip to the world</button>
+
+<canvas id="flip" class="stage" aria-hidden="true"></canvas>
+<canvas id="mask" class="stage" aria-hidden="true"></canvas>
+<i id="cue" aria-hidden="true"></i>
+
+<nav id="atlas" aria-label="Domains"><ul></ul></nav>
+
+<div id="tag" class="caption" aria-hidden="true"><b></b><span></span></div>
+
+<section id="page" role="dialog" aria-labelledby="pageTitle" inert>
+  <div class="cell splash">
+    <p class="caption" id="pageSection"></p>
+    <h2 id="pageTitle" tabindex="-1"></h2>
+  </div>
+  <div id="pageBody"></div>
+  <div class="turns">
+    <button type="button" id="prev"></button>
+    <button type="button" id="close">Back to the world</button>
+    <button type="button" id="next"></button>
+  </div>
+</section>
+
+<div id="loader" role="status" aria-label="Loading"><p class="caption" hidden></p><div class="bar"><i></i></div></div>
+</body>
+</html>
